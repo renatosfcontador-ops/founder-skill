@@ -2,7 +2,7 @@
 
 **Simulação, não é cliente real.** Compradores fictícios gerados por modelo de linguagem (haiku). A taxa é um teto otimista e a variação entre rodadas (cerca de 5 pontos) é do tamanho do ruído. Preços não foram alterados em nenhum momento; nenhuma mensagem foi enviada a ninguém; nada foi publicado em produção.
 
-_Gerado em 07/12 13:29 (horário local)._
+_Gerado em 07/12 13:41 (horário local)._
 
 ## Selo Dourado
 
@@ -34,37 +34,40 @@ _Gerado em 07/12 13:29 (horário local)._
 
 ## Contabilidade Digital (Reis Consultoria Contábil)
 
-- Rodadas: **9**; clientes simulados: **900**.
-- Intenção de contratar (sem preço citado): **414** (**46.0%**).
-- Evolução da taxa por rodada: R1 44%, R2 44%, R3 50%, R4 53%, R5 49%, R6 41%, R7 44%, R8 53%, R9 36%.
+- Rodadas: **10**; clientes simulados: **1000**.
+- Intenção de contratar (sem preço citado): **436** (**43.6%**).
+- Evolução da taxa por rodada: R1 44%, R2 44%, R3 50%, R4 53%, R5 49%, R6 41%, R7 44%, R8 53%, R9 36%, R10 22%.
 
 ### As 10 objeções mais comuns (todas as rodadas)
 
-1. Já tem contador/prestador de confiança — 255 citações
-2. Pergunta o valor (preço fixo; responder com valor) — 216 citações
-3. Desconfia de validação/atendimento por IA — 193 citações
-4. Quer falar com uma pessoa de verdade — 173 citações
-5. Empresa desconhecida / medo de golpe — 115 citações
-6. Quer garantia/devolução se der errado — 92 citações
-7. Prazo/urgência (só compra perto do vencimento) — 91 citações
-8. Certificado aceito pela Receita/bancos? — 55 citações
-9. Segurança dos dados / online — 37 citações
-10. Quer indicação de alguém que já usou — 26 citações
+1. Já tem contador/prestador de confiança — 285 citações
+2. Pergunta o valor (preço fixo; responder com valor) — 282 citações
+3. Desconfia de validação/atendimento por IA — 209 citações
+4. Quer falar com uma pessoa de verdade — 185 citações
+5. Empresa desconhecida / medo de golpe — 125 citações
+6. Quer garantia/devolução se der errado — 106 citações
+7. Prazo/urgência (só compra perto do vencimento) — 104 citações
+8. Certificado aceito pela Receita/bancos? — 66 citações
+9. Segurança dos dados / online — 40 citações
+10. Quer indicação de alguém que já usou — 31 citações
 
 ### O que funcionou (falas de quem fechou)
 
 - "Sou MEI e preciso ficar em dia com a Receita sem perder tempo. Não me importo de começar falando com a IA, desde que ela resolva de verdade."
-- "Eu quero abrir a empresa e nao entendo de imposto. Preciso de alguem que cuide disso para eu focar no trabalho."
-- "Tenho um Simples e nao entendo bem de imposto. Se eu puder acompanhar tudo no portal e falar com gente do escritorio, eu topo experimentar."
-- "Estou cansada do contador atual, que nao responde. Se esse escritorio atende de verdade e me explica o regime certo, eu troco. Guardo as notas no celular mesmo."
-- "Sou caminhoneira e nao tenho tempo para papelada. Tenho medo da Receita, entao preciso de alguem que cuide disso."
-- "Eu comparo preco e fico com o que entrega mais por menos. Se o servico for igual ao do meu contador e custar menos, eu troco."
+- "Um colega me indicou e eu confio nele. Mas quero falar com uma pessoa de verdade, nao com um robo, pelo menos para tirar as duvidas do primeiro mes."
+- "Sou MEI caminhoneira e cansei do contador atual, que nao responde. Nao entendo qual regime serve para mim e preciso de alguem que me diga."
+- "Tenho medo da Receita e quero ficar em dia como caminhoneira MEI. So olho imposto no vencimento, entao preciso de alguem que cuide disso."
+- "Estou abrindo empresa e nao entendo de imposto. Preciso de alguem que cuide disso."
+- "Eu compro quem mostra o preco direito e cobra justo. Se o plano for mais barato que o que eu cotei, eu fecho."
 
 ## Como ler a evolução
 Selo Dourado: as rodadas ficaram entre 23% e 32% sem tendência; os controles (apresentação básica) deram 29%, 31%. Contabilidade: entre 41% e 53%; controles 44%, 41%, 53%. As hipóteses de texto (CNPJ, equipe humana, passo a passo, conversa sem compromisso) **não se separam do ruído**. Conclusão honesta: o que move a venda não é mais texto na apresentação, e sim prova real de confiança e caminho para uma pessoa.
 
 ## Contabilidade com preço (rodada 9)
 As rodadas 1 a 8 da Contabilidade rodaram **sem preço** (intenção de contratar, média de 47%). A rodada 9 usou a tabela do Renato (em salários mínimos, +20% sobre a folha, Blindagem opcional): **36%**. Motivo "preço" subiu de cerca de 9 para 22 recusas em 100. Os mais sensíveis são MEI e profissional liberal, que pedem para comparar e acham alto para o começo. Atenção: a taxa geral da Contabilidade acima mistura as duas situações; o número realista é o da rodada 9. Resposta de valor a usar (sem desconto): tudo online, equipe do escritório, impostos e guias acompanhados em um portal. O valor em reais depende da variável SALARIO_MINIMO, que não chutei.
+
+### Rodada 10: honorário em reais, valor logo no começo (salário mínimo 2026 = R$ 1.621,00)
+Intenção de contratar: **22%**. Por segmento: Simples Nacional 10 de 30 (33%); Lucro Presumido e Real 12 de 20 (60%); **MEI 0 de 35 e MEI caminhoneiro 0 de 15 (0%)**. A resposta "100% online, rápido, sem sair de casa, contador por chamada, CRC-PJ" foi lida, mas não bastou para o MEI: a mensalidade de R$ 1.621,00 pesa demais para quem fatura pouco, e o MEI não via necessidade de contador pago todo mês. Preço não foi alterado e não há sugestão de desconto; a decisão sobre foco comercial é do Renato. Dado prático: o público que hoje responde ao valor é Simples e Presumido/Real. Para MEI, a objeção de valor (66 citações na rodada) não se resolve só com texto. Por isso a taxa geral da Contabilidade nas rodadas com preço (36% e 22%) é o número realista, não os 47% sem preço.
 
 ## Problemas a corrigir, em ordem de prioridade
 
