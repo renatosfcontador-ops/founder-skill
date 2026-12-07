@@ -1,0 +1,74 @@
+{
+  "business": "Carteira Digital Sem Fronteira e programa de afiliados - exemplo ficticio de simulacao",
+  "target": "Pessoa que compra produtos do Grupo Reis e quer pagar 33% mais barato pela Carteira; e quem quer indicar e ganhar como afiliado",
+  "where": "Brasil, online",
+  "age": [
+    20,
+    60
+  ],
+  "segments": [
+    {
+      "name": "Cliente comprador",
+      "share": 0.55,
+      "income": [
+        24000,
+        90000
+      ]
+    },
+    {
+      "name": "Afiliado iniciante",
+      "share": 0.3,
+      "income": [
+        12000,
+        48000
+      ]
+    },
+    {
+      "name": "Afiliado com audiencia",
+      "share": 0.15,
+      "income": [
+        24000,
+        120000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Gosta de vantagem",
+      "share": 0.25,
+      "how": "Se ve vantagem clara, topa."
+    },
+    {
+      "name": "Desconfia de carteira digital",
+      "share": 0.25,
+      "how": "Nao entende onde fica o dinheiro."
+    },
+    {
+      "name": "Quer renda extra",
+      "share": 0.2,
+      "how": "Procura algo para indicar."
+    },
+    {
+      "name": "Pratico",
+      "share": 0.15,
+      "how": "Quer o caminho mais curto."
+    },
+    {
+      "name": "Indicacao",
+      "share": 0.15,
+      "how": "Segue quem confia."
+    }
+  ],
+  "objections": [
+    "O que e exatamente a Carteira?",
+    "Como sei que meu saldo esta seguro?",
+    "Como e quando recebo como afiliado?",
+    "Vale a pena para quem compra uma vez so?",
+    "Medo de ser esquema"
+  ],
+  "habits": [
+    "voce usa Pix todo dia",
+    "voce participa de grupos de WhatsApp",
+    "voce ja viu propostas de renda extra"
+  ]
+}

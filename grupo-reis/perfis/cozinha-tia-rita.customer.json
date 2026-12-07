@@ -1,0 +1,74 @@
+{
+  "business": "Cozinha Tia Rita (marmitas e comida caseira) - exemplo ficticio de simulacao",
+  "target": "Trabalhador e familia da regiao que quer almoco caseiro, bom e pratico",
+  "where": "Entrega e retirada local",
+  "age": [
+    22,
+    60
+  ],
+  "segments": [
+    {
+      "name": "Trabalhador do comercio",
+      "share": 0.45,
+      "income": [
+        24000,
+        48000
+      ]
+    },
+    {
+      "name": "Familia",
+      "share": 0.35,
+      "income": [
+        48000,
+        120000
+      ]
+    },
+    {
+      "name": "Escritorios e empresas pequenas",
+      "share": 0.2,
+      "income": [
+        60000,
+        180000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Almoca fora todo dia",
+      "share": 0.3,
+      "how": "Cansou de lanche."
+    },
+    {
+      "name": "Quer comida de casa",
+      "share": 0.25,
+      "how": "Valoriza tempero caseiro."
+    },
+    {
+      "name": "Pede por WhatsApp",
+      "share": 0.2,
+      "how": "Quer cardapio e pedido na hora."
+    },
+    {
+      "name": "Compra por indicacao",
+      "share": 0.15,
+      "how": "Segue vizinho e colega."
+    },
+    {
+      "name": "Observa higiene",
+      "share": 0.1,
+      "how": "Olha foto e avaliacao."
+    }
+  ],
+  "objections": [
+    "Chega quente?",
+    "Tem opcao leve ou sem frituras?",
+    "Entrega no meu bairro?",
+    "Posso pedir toda semana sem enjoar?",
+    "Como sei que e limpo?"
+  ],
+  "habits": [
+    "voce almoca no horario fixo do trabalho",
+    "voce pede pelo WhatsApp",
+    "voce compara o preco do prato feito do bairro"
+  ]
+}

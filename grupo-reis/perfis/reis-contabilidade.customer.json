@@ -1,0 +1,88 @@
+{
+  "business": "Reis Consultoria Contabil (contabilidade digital) - exemplo ficticio de simulacao",
+  "target": "Empreendedor que quer abrir ou trocar de contador: MEI, MEI caminhoneiro, Simples Nacional, Lucro Presumido e Lucro Real",
+  "where": "Brasil, atendimento digital",
+  "age": [
+    22,
+    65
+  ],
+  "segments": [
+    {
+      "name": "MEI",
+      "share": 0.35,
+      "income": [
+        24000,
+        81000
+      ]
+    },
+    {
+      "name": "MEI caminhoneiro",
+      "share": 0.15,
+      "income": [
+        40000,
+        81000
+      ]
+    },
+    {
+      "name": "Simples Nacional",
+      "share": 0.3,
+      "income": [
+        81000,
+        480000
+      ]
+    },
+    {
+      "name": "Presumido e Real",
+      "share": 0.2,
+      "income": [
+        480000,
+        3000000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Cansado do contador atual",
+      "share": 0.25,
+      "how": "Reclama que ninguem responde."
+    },
+    {
+      "name": "Quer abrir empresa",
+      "share": 0.2,
+      "how": "Esta comecando e nao entende de imposto."
+    },
+    {
+      "name": "Medo da Receita",
+      "share": 0.2,
+      "how": "So quer ficar em dia e dormir tranquilo."
+    },
+    {
+      "name": "Compara honorarios",
+      "share": 0.15,
+      "how": "Pede orcamento em varios lugares."
+    },
+    {
+      "name": "Indicacao",
+      "share": 0.1,
+      "how": "Segue a indicacao de um colega."
+    },
+    {
+      "name": "Prefere conversar pessoalmente",
+      "share": 0.1,
+      "how": "Nao confia em atendimento so digital."
+    }
+  ],
+  "objections": [
+    "Meu contador atual me conhece ha anos",
+    "Nao sei se contabilidade digital e confiavel",
+    "Medo de perder meus documentos na troca",
+    "Quero falar com uma pessoa de verdade",
+    "Nao entendo qual regime serve para mim",
+    "Caminhoneiro: nao tenho tempo para papelada"
+  ],
+  "habits": [
+    "voce resolve tudo pelo WhatsApp",
+    "voce guarda notas numa pasta ou no celular",
+    "voce so olha o imposto no vencimento"
+  ]
+}

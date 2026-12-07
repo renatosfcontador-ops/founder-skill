@@ -1,0 +1,80 @@
+{
+  "business": "Selo Dourado (certificado digital 100% online) - exemplo ficticio de simulacao",
+  "target": "Dono de empresa pequena, MEI, profissional liberal ou autonomo que precisa de e-CPF ou e-CNPJ A1 e quer resolver pela internet",
+  "where": "Brasil, 100% online",
+  "age": [
+    25,
+    60
+  ],
+  "segments": [
+    {
+      "name": "MEI e autonomo",
+      "share": 0.45,
+      "income": [
+        24000,
+        60000
+      ]
+    },
+    {
+      "name": "Pequena empresa",
+      "share": 0.4,
+      "income": [
+        60000,
+        240000
+      ]
+    },
+    {
+      "name": "Profissional liberal",
+      "share": 0.15,
+      "income": [
+        90000,
+        300000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Quer resolver rapido",
+      "share": 0.25,
+      "how": "Prefere fazer tudo pelo celular, sem sair de casa."
+    },
+    {
+      "name": "Desconfiado de golpe",
+      "share": 0.2,
+      "how": "Pesquisa se a empresa existe antes de pagar."
+    },
+    {
+      "name": "Indicacao de conhecido",
+      "share": 0.2,
+      "how": "So compra de quem alguem de confianca indicou."
+    },
+    {
+      "name": "Deixa para a ultima hora",
+      "share": 0.15,
+      "how": "Lembra do prazo quando falta pouco."
+    },
+    {
+      "name": "Compara antes de decidir",
+      "share": 0.1,
+      "how": "Abre varias abas e le tudo."
+    },
+    {
+      "name": "Fiel a quem ja atende",
+      "share": 0.1,
+      "how": "Tem um prestador de longa data e nao troca facil."
+    }
+  ],
+  "objections": [
+    "Nao sei se e seguro fazer tudo online",
+    "Meu contador sempre resolveu isso para mim",
+    "Nunca ouvi falar da empresa",
+    "Tenho medo de dar errado na validacao por video",
+    "Preciso para hoje",
+    "Nao entendo o que e a Carteira Digital Sem Fronteira"
+  ],
+  "habits": [
+    "voce usa o celular para quase tudo",
+    "voce so lembra do certificado quando vence",
+    "voce pergunta ao contador antes de comprar"
+  ]
+}

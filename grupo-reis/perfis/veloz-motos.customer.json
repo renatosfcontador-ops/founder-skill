@@ -1,0 +1,74 @@
+{
+  "business": "Loja de motos Veloz - exemplo ficticio de simulacao",
+  "target": "Quem precisa de moto para trabalho (entrega, motoboy) ou para o dia a dia",
+  "where": "Regiao da loja, com reserva online",
+  "age": [
+    20,
+    55
+  ],
+  "segments": [
+    {
+      "name": "Entregador e motoboy",
+      "share": 0.4,
+      "income": [
+        24000,
+        54000
+      ]
+    },
+    {
+      "name": "Trabalhador urbano",
+      "share": 0.4,
+      "income": [
+        36000,
+        90000
+      ]
+    },
+    {
+      "name": "Entusiasta",
+      "share": 0.2,
+      "income": [
+        60000,
+        180000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Precisa para trabalhar",
+      "share": 0.3,
+      "how": "Moto parada e dinheiro perdido."
+    },
+    {
+      "name": "Compara parcela",
+      "share": 0.25,
+      "how": "Olha a parcela antes do modelo."
+    },
+    {
+      "name": "Gosta de ver pessoalmente",
+      "share": 0.2,
+      "how": "So fecha depois de ir a loja."
+    },
+    {
+      "name": "Fiel a marca",
+      "share": 0.15,
+      "how": "Ja tem marca preferida."
+    },
+    {
+      "name": "Reserva online",
+      "share": 0.1,
+      "how": "Gosta de garantir pelo celular."
+    }
+  ],
+  "objections": [
+    "Tem garantia e revisao?",
+    "Aceita minha moto na troca?",
+    "Como funciona o financiamento?",
+    "A loja e confiavel?",
+    "Posso ver pessoalmente antes de reservar?"
+  ],
+  "habits": [
+    "voce pesquisa no celular antes de ir a loja",
+    "voce pergunta em grupo de motoboys",
+    "voce ja viu anuncio de moto nas redes"
+  ]
+}
