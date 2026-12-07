@@ -2,6 +2,8 @@
 
 SIMULACAO: tudo aqui e ficticio. Compradores simulados nao sao clientes reais.
 
+Regra geral: 33% de desconto pela Carteira Digital Sem Fronteira vale em todos os produtos do ecossistema.
+
 ## Regras
 - Precos do Renato sao fixos. Nenhuma skill sugere baixar preco nem compara com concorrente ou fornecedor. Objecao de preco vira resposta de valor (tecnologia, rapidez, 100% online).
 - Nunca usar custo de fornecedor, CPF, chaves ou .env.
